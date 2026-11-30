@@ -569,7 +569,7 @@ h2 {
 	color:${webleger.site.style.muted.foreground};
 	background-color:${webleger.site.style.primary.background.color.light};
 }
-.service_block .greenBackGround .block {
+.service_block .greenBackGround .block, .service_block .greenBackGround .block .blockBody, .service_block .greenBackGround .block .blockContent {
 	width:100%
 }
 .service_block .greenBackGround.block_wraping{

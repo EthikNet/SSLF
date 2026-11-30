@@ -20,7 +20,4 @@ Cette prestation est incluse dans le financement du service déchets et permet d
 
 C’est l’association MAXIMUM qui collecte les encombrants.
 
-> **Inscription**
->  auprès de la Mairie
-
 Le ramassage s'effectue 4 fois /an.
