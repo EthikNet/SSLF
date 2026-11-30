@@ -1,7 +1,7 @@
 title=Prochain ramassage encombrants
 date=2026-06-22
 type=org_openCiLife_block
-category=infos_utiles
+category=infos_utiles, encombrants_prochain_passage
 subTemplate=sslf.cardWithDetailsSubTemplate
 tags=
 status=published

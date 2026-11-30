@@ -552,7 +552,7 @@ h2 {
 .service_block .blockContent img{
 	max-width:100%;
 }
-.service_block blockquote{
+.service_block blockquote, .greenBackGround .block{
 	display: flex;
 	flex-wrap: wrap;
     gap: 6px;
@@ -562,13 +562,27 @@ h2 {
     border-left:none;
 	background-color:${webleger.site.style.card.background.color};
 }
-.service_block blockquote p{
+.service_block blockquote p, .greenBackGround .block{
 	width:48%;
 	border-radius:10%;
 	padding:12px;
 	color:${webleger.site.style.muted.foreground};
 	background-color:${webleger.site.style.primary.background.color.light};
 }
+.service_block .greenBackGround .block {
+	width:100%
+}
+.service_block .greenBackGround.block_wraping{
+	margin:0;
+}
+.service_block .greenBackGround .block_title_image, .service_block .greenBackGround .greenButtonLikeChildDivs {
+	display:none;
+}
+.service_block .greenBackGround .blockTitle {
+	font-weight: 700;
+	letter-spacing: initial;
+	font-size: medium;
+ }
 .service_block blockquote p strong{
 	color:${webleger.site.style.color};
 }
