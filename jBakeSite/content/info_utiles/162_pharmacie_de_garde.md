@@ -7,9 +7,9 @@ tags=
 status=published
 contentImage=images/icones/pharmacie.svg
 contentImageSpecificClass=green round
-location=Pharmacie BEAUCHET, 84 Bis Rue Grande, 23160 Azerables
-phone=05 55 63 50 63
+location= Pharmacie DOMENGER 28 av de la Promenade ST SORNIN LEULAC
+phone=05 55 76 32 49
 order=162
 ~~~~~~
 --------------------------------------
-*De garde du Samedi 28 au Dimanche 29 Novembre*
+*De garde du Samedi 5 au Dimanche 6 Décembre*

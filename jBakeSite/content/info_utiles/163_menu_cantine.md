@@ -10,4 +10,4 @@ contentImageSpecificClass=orange round
 files={"data":[{"location":"fichiers/scolaire/menus_cantine.pdf", "label":"Menu de la semaine", "icon":"images/icones/dowload.svg", "main":true}]}
 order=163
 ~~~~~~
-Du 1er au 7 juin 2026
+	

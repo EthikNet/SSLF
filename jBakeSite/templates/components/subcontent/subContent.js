@@ -5,8 +5,6 @@ $(document).ready(function(){
 	var subContentBlock = userFiltersDiv.parent();
 	var allFiltersGroup = userFiltersDiv.find(".filterElements");
 	
-	
-	
 	console.log ("UserFilters : filtering using : " + allFiltersGroup.size() + " filterGroups");
 	
 	//init
