@@ -14,4 +14,4 @@ order=802
 ~~~~~~
 #Agenda
 
-Conseil, marché, fêtes, sport, culture : tout l'agenda de la commune, synchronisé avec Google Agenda.
+Fêtes, marchés, évènements sportifs et culturels, conseils municipaux.

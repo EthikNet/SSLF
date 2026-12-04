@@ -1,4 +1,4 @@
-title=Le centre
+title=Le centre bourg
 date=2026-07-23
 type=org_openCiLife_block
 category=histoire
@@ -9,7 +9,7 @@ order=504
 ~~~~~~
 ### Présentation du bourg
 
-Saint-Sulpice, petit village sous l’ancien régime, est maintenant un des bourgs les plus coquets du département ; placé à l’extrémité d’un plateau, au croisement de plusieurs routes, il prend chaque année de l’extension que le percement de nouvelles voies qui, en quelque sorte, le ceintureront d’un boulevard, ne peut qu’accroître.
+Saint-Sulpice, petit village sous l'Ancien Régime, est maintenant un des bourgs les plus coquets du département. Placé à l'extrémité d'un plateau, au croisement de plusieurs routes, il a pris de l'extension au fil des années et s'est doté de nouvelles voies.
 
 #### Population
 
@@ -59,7 +59,7 @@ Un procès-verbal des 23 et 24 nivôses au II de la société populaire du Dorat
 Les élections municipales ont toujours été fort suivies.
 
 #### Foires et fêtes
-![photo d'une foire il y a longtemps](${webleger.build.host}/images/tourisme/photo_bourg_ancien_foire.jpg) Saint-Sulpice, avant la Révolution, n’avait ni foires, ni marchés ; ultérieurement, on créa une foire par mois et un marché le mercredi. Il est aujourd’hui le mardi.
+![photo d'une foire il y a longtemps](${webleger.build.host}/images/tourisme/photo_bourg_ancien_foire.jpg) Saint-Sulpice, avant la Révolution, n’avait ni foires, ni marchés ; ultérieurement, on créa une foire par mois et un marché le mercredi.
 
 Ces créations n’eurent sans doute pas de succès, car une pancarte imprimée de l’an II, portant Avis aux Citoyens, annonce que les foires se tiendront les 4 des mois de vendémiaire, frimaire, pluviôse, germinal, prairial et thermidor et le marché le quartidi.
 En 1823, une délibération porte que les trois nouvelles foires des 21 mars, 21 juillet et 21 nov. créées par ordonnance du 22 juillet 1818, ayant très bien pris, on demandera à l’administration l’autorisation d’en tenir trois autres les 21 janv., 21 mai et 21 sept. En 1831et 1832, le nombre des foires fut porté à 12.

@@ -6,4 +6,4 @@ villageTaille=disparu
 status=published
 order=538
 ~~~~~~
-Lieu où était construite une métairie dépendant de Piégut, démolie au milieu du XIXe siècle. Sylvain Pot, est dit Seigneur de ce lieu en 1659.
+Lieu où était construite une métairie dépendant de Piégut, démolie au milieu du XIX<sup>e</sup> siècle. Sylvain Pot, est dit Seigneur de ce lieu en 1659.

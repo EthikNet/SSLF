@@ -15,5 +15,5 @@ order=504
 |Paris|343 km|
 |Toulouse|346 km|
 |Lyon|374 km|
-|Néewiller-près-Lauterbourg|825  km|
+|Néewiller-près-Lauterbourg *(ville jumelée)*|825  km|
 Trajets en voiture, durées données à titre indicatif.

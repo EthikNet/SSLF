@@ -15,7 +15,7 @@ La mention « les Feuilles » est ajoutée en 1404 pour distinguer ce Saint-Sulp
 
 |-------|-----|
 |1254|**Saint Sulpiza**|
-|1404|il a été ajouté "les feuilles" pour distinguer ce "Saint Sulpice" des autres, fort nombreux dans la région : **Saint Sulpice Terra Foliorum** (à cause du pays boisé)|
+|1404|**Saint Sulpice Terra Foliorum** : a été ajouté "les feuilles" : à cause du pays boisé|
 |1408|**Sanctus Sulpicius**|
 |1466|**Saint Soulpize en la Terre aux Feuilles**|
 |1481|**Saint Sulpice le Feuillois**|
@@ -24,6 +24,6 @@ La mention « les Feuilles » est ajoutée en 1404 pour distinguer ce Saint-Sulp
 |1517|**Saint Sulpice le Feuleys**|
 |1523|**Saint Sulpice le Feuillays**|
 |1547|**Saint Sulpice les Feuilles**|
-|Jusqu'au milieu du XVIIème siècle|**Saint Sulpice les Feuilles** est employé concurremment avec la forme **Saint Sulpice Terre aux Feuilles**|
-|XVIIIème siècle|**Saint Sulpice les Feuilles** est employé seul|
+|Jusqu'au milieu du XVII<sup>e</sup> siècle|**Saint Sulpice les Feuilles** est employé concurremment avec la forme **Saint Sulpice Terre aux Feuilles**|
+|XVIII<sup>e</sup> siècle|**Saint Sulpice les Feuilles** est employé seul|
 

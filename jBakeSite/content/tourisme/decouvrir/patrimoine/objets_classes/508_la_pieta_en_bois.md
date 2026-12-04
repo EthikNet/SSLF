@@ -12,6 +12,8 @@ order=508
 
 ![photo de la statuette La Pietà](${webleger.build.host}/images/tourisme/objet_classes_statut_pieta.jpg)
 
-Cette statuette en bois, qui mesure 72 cm de haut, daterait du XVIe siècle.
+Cette statuette en bois, qui mesure 72 cm de haut, daterait du XVI<sup>e</sup> siècle.
 Le Christ, de la taille d'un enfant, est assis sur les genoux de la Vierge. Il est représenté moustachu et barbu et il porte la couronne d'épines.
 Cette œuvre laisse apparaître des traces de polychromie.
+
+Classée au titre d'objet aux Monuments Historiques (en 1964).
