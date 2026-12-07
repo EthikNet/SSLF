@@ -7,9 +7,9 @@ tags=
 status=published
 contentImage=images/icones/pharmacie.svg
 contentImageSpecificClass=green round
-location= Pharmacie DOMENGER 28 av de la Promenade ST SORNIN LEULAC
-phone=05 55 76 32 49
-freeDate=du Samedi 5 au Dimanche 6 Décembre
+location=Bessines sur Gartempe
+phone=05 55 76 13 46
+freeDate=Le samedi 12 et dimanche 13 decembre
 order=162
 ~~~~~~
 --------------------------------------
