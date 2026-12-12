@@ -3,6 +3,10 @@
 	border-radius:15px;
 }
 
+.navbar-collapse {
+	direction:rtl;
+}
+
 .navbar-transparent{
 	background-color: rgb(250,250,250,0.5);
 	backdrop-filter: blur(4px);
@@ -333,6 +337,7 @@ h2 {
 	letter-spacing:initial;
 	font-weight:800;
 	font-size: x-small;
+	line-height: normal;
 	color:${webleger.site.style.impact.color};
 }
 .publication .publication_title {
@@ -719,6 +724,7 @@ h2 {
 	display:flex;
 	flex-wrap:wrap;
 	gap:12px;
+	flex-direction: column;
 	padding-left:0;
 }
 .listAsMiniCard ul li {
@@ -1055,11 +1061,17 @@ h2 {
 		flex-wrap: wrap;
 		flex-direction:row;
 	}
+	.blockWithImageSmall_list, .blockWithImageMedium_list{
+		flex-direction:row;
+	}
 	
 	.aide .block img{
 		max-width:600px;
 	}
 	
+	.listAsMiniCard ul {
+		max-height: 250px;
+	}
 	.listAsMiniCard ul li {
 		width:48%;
 	}

@@ -183,6 +183,7 @@ img {
 
 #mainContent img {
 	margin: 5px;
+	max-width: 100%;
 }
 
 .content_tags{

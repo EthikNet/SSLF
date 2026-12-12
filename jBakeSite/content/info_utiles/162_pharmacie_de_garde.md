@@ -9,7 +9,7 @@ contentImage=images/icones/pharmacie.svg
 contentImageSpecificClass=green round
 location=Bessines sur Gartempe
 phone=05 55 76 13 46
-freeDate=Le samedi 12 et dimanche 13 decembre
+freeDate=Le samedi 12 et dimanche 13 décembre
 order=162
 ~~~~~~
 --------------------------------------
