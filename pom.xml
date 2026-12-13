@@ -20,7 +20,6 @@
 
 	<properties>
 		<publish.url>scm:git:git@github.com:EthikNet/SSLF.git</publish.url>
-		<build.zip.phase>none</build.zip.phase>
 		<webleger.version>${parent.version}</webleger.version>
 	</properties>
 

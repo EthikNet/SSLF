@@ -22,6 +22,7 @@
 		<publish.url>scm:git:git@github.com:yourGitHubLogin/yourRepo.git</publish.url>
 		<weblegerPom.minify.css.basename>combined.min.css</weblegerPom.minify.css.basename>
 		<weblegerPom.minify.js.basename>combined.min.js</weblegerPom.minify.js.basename>
+		<build.zip.phase>none</build.zip.phase>
 
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 	</properties>
@@ -364,7 +365,7 @@
                 <executions>
                     <execution>
                     	<id>ZIP_website</id> <!-- this is used for inheritance merges -->
-                        <phase>$build.zip.phase}</phase>
+                        <phase>${build.zip.phase}</phase>
                         <goals>
                             <goal>single</goal>
                         </goals>
