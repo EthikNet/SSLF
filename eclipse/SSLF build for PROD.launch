@@ -9,6 +9,7 @@
     <listAttribute key="M2_PROPERTIES">
         <listEntry value="webleger.build.host=${webleger.build.host.prefered.protocol}://www.saint-sulpice-les-feuilles.fr"/>
         <listEntry value="webleger.build.host.prefered.protocol=https"/>
+        <listEntry value="build.zip.phase=package"/>
     </listAttribute>
     <stringAttribute key="M2_RUNTIME" value="EMBEDDED"/>
     <booleanAttribute key="M2_SKIP_TESTS" value="false"/>

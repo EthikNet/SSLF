@@ -321,6 +321,10 @@ h2 {
 	flex-wrap:wrap;
 }
 
+.publication_list .publication {
+	width:100%;
+}
+
 .publication {
 	border-radius:24px;
 	margin:10px;
@@ -1041,6 +1045,12 @@ h2 {
 	.imageHeroSection  .title .blockContent p {
 		width:60%;
 	}
+	.enDirecteGroup .faceBookNews{
+		width:98%;
+	}
+	.enDirecteGroup #panneauPocket_infos{
+		width:98% !important;
+	}
 	#panneauPocket_infos .actions_list {
 		flex-direction:column;
 	}
@@ -1050,11 +1060,11 @@ h2 {
 		flex-wrap: wrap;
 		flex-direction:row;
 	}
-	.publication_list .publication{
-		width:45%;
+	.publication_list .publication {
+		width:100%;
 	}
-	.publication_list .full{
-		width:45%;
+	#actusAndDocuments_list .publication_list .publication {
+		width:47%
 	}
 	.serviceGroup_list {
 		display:flex;
@@ -1091,7 +1101,14 @@ h2 {
 	.vieEconomique .annuaire .blockWithImageSmall{
 		height: 575px;
 	}
+	.notreTeritoire .groupe_content{
+		width:46%;
+	}
 	
+	.notreTeritoire .blockIcon_wraper {
+		display:flex;
+	}
+		
 	.footerSecondRow {
 		width:50% !important;
 		margin-top: 24px;
@@ -1104,17 +1121,6 @@ h2 {
 	.imageHeroSection  .title {
 		min-width:900px;
 	}
-	.faceBookNews {
-		width:65%;
-	}
-	#paneauPocketGroup {
-		width:32%
-	}
-	
-	.publication_list .publication{
-		width:45%;
-	}
-	
 	.aide .block img{
 		max-width:1000px;
 	}
@@ -1126,3 +1132,19 @@ h2 {
 		width:48%;
 	}
 }
+
+@media screen and (min-width: 1200px){
+	.imageHeroSection  .title {
+		min-width:1200px;
+	}
+	.block_wraping.enDirecteGroup {
+		flex-direction:row;
+	}
+	.enDirecteGroup .faceBookNews {
+		width:65%;
+	}
+	#paneauPocketGroup {
+		width:32%
+	}
+}
+

@@ -20,6 +20,8 @@
 
 	<properties>
 		<publish.url>scm:git:git@github.com:EthikNet/SSLF.git</publish.url>
+		<build.zip.phase>none</build.zip.phase>
+		<webleger.version>${parent.version}</webleger.version>
 	</properties>
 
 	<dependencies>
@@ -33,9 +35,13 @@
 	</distributionManagement>
 
 	<build>
+		<finalName>${name}</finalName>
 		<plugins>
 			<plugin>
 				<artifactId>maven-antrun-plugin</artifactId>
+			</plugin>
+			<plugin>
+				<artifactId>maven-assembly-plugin</artifactId>
 			</plugin>
 		</plugins>
 	</build>

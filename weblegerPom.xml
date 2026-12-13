@@ -357,12 +357,14 @@
 						</execution>
 					</executions>
 				</plugin>
-				 <plugin>
+				<plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-assembly-plugin</artifactId>
+                <version>3.8.0</version>
                 <executions>
                     <execution>
-                        <phase>package</phase>
+                    	<id>ZIP_website</id> <!-- this is used for inheritance merges -->
+                        <phase>$build.zip.phase}</phase>
                         <goals>
                             <goal>single</goal>
                         </goals>
