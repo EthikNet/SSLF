@@ -1060,9 +1060,6 @@ h2 {
 		flex-wrap: wrap;
 		flex-direction:row;
 	}
-	.publication_list .publication {
-		width:100%;
-	}
 	#actusAndDocuments_list .publication_list .publication {
 		width:47%
 	}
@@ -1123,6 +1120,10 @@ h2 {
 	}
 	.aide .block img{
 		max-width:1000px;
+	}
+	
+	.publication_list .publication {
+		width:45%;
 	}
 	
 	.blockWithImageSmall{
