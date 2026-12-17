@@ -60,8 +60,8 @@
 			</div>
 			
 		</#if>
-		<@common.buildFiles item "<hr/>"/>
 	</div>
+	<@common.buildFiles item "<hr/>"/>
 </#macro>
 
 <#macro cardWithDetailsSubTemplate theBlock>
@@ -545,9 +545,7 @@
 		<#if (beneficiairesItems?size > 0)>
 			<div class="elementWithIconSmallWrap">
 				<div class="beneficiaires"><span class="label">Bénéficiaires : </span>
-					<#list beneficiairesItems as beneficiairesItem>
-						${beneficiairesItem}
-					</#list>
+					<@sequenceHelper.join beneficiairesItems "&nbsp;/ " "", "span class=\"beneficiaire\""/>
 				</div>
 			</div>
 		</#if>
@@ -560,9 +558,9 @@
 		<#if (porteursItems?size > 0)>
 			<div class="elementWithIconSmallWrap">
 				<div class="iconWrap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg></div>
-				<div class="porteur"><span class="label">Porteur : </span>
+				<div class="porteurs"><span class="label">Porteur : </span>
 					<#list porteursItems as porteursItem>
-						${porteursItem}
+						<@sequenceHelper.join porteursItems "&nbsp;/" "", "span class=\"porteur\""/>
 					</#list>
 				</div>
 			</div>
@@ -577,9 +575,7 @@
 			<div class="elementWithIconSmallWrap">
 				<div class="iconWrap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg></div>
 				<div class="partenaires"><span class="label">Partenaires : </span>
-					<#list partenairesItems as partenairesItem>
-						${partenairesItem}
-					</#list>
+					<@sequenceHelper.join partenairesItems "&nbsp;/" "", "span class=\"partenaire\""/>
 				</div>
 			</div>
 		</#if>
@@ -593,9 +589,7 @@
 		<div class="elementWithIconSmallWrap">
 				<div class="iconWrap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.744 17.736a6 6 0 1 1-7.48-7.48"></path><path d="M15 6h1v4"></path><path d="m6.134 14.768.866-.5 2 3.464"></path><circle cx="16" cy="8" r="6"></circle></svg></div>
 				<div class="financeurs"><span class="label">Financeurs : </span>
-					<#list financeursItems as financeursItem>
-						${financeursItem}
-					</#list>
+					<@sequenceHelper.join financeursItems "&nbsp;/" "", "span class=\"financeur\""/>
 				</div>
 			</div>
 		</#if>

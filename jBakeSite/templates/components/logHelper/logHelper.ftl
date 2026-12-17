@@ -21,25 +21,40 @@
 	<#return "" />
 </#function>
 
-<#function isEnabled()>
-	<#return (config.site_debug_enabled)?? && config.site_debug_enabled == "true">
+<#function isEnabled(level, logger)>
+	<#local isEnable = false>
+	<#local isEnable = (config.site_debug_enabled)?? && config.site_debug_enabled == "true">
+	
+	<#-- TODO use Level and logger to check configuration -->
+	<#return isEnable>
 </#function>
 
 <#-- display debug messages in HTML page. Only displayend if "site.debug.enabled" exist and is "true"
 param : message : the message to display (a String)
 -->
 <#macro debug message...>
-	<#if isEnabled()>
-		<div class="debug">
+	 <@log "DEBUG", "DEFAULT" />
+</#macro>
+
+<#-- display debug messages in HTML page. Only displayend if "site.debug.enabled" exist and is "true"
+param : lelve : the log level (TRACE=600, DEBUG=500, INFO=400, WARN=300, ERROR=200, FATAL=100)
+param : message : the message to display (a String)
+-->
+<#macro log level logger message... >
+	<#local logLevel = "DEBUG">
+	<#local logger = "DEFAULT">
+	<#local cssClass = "log " + logLevel?lower_case>
+	<#if isEnabled(level, logger)>
+		<div class="${cssClass}">
 		<#if (message?is_hash)>
 			<#-- Called using <@macro debug "A message"> OR <@macro debug "first message", "Second message"> OR <@macro debug "first message", ["Second message", "And an other"]> -->
 			<#list message as key, value>
 				<#if value?is_sequence>
 					<#list value as aMessage>
-						<p class="debug"> ${key} = ${aMessage}</p>
+						<p class="${cssClass}"> ${key} = ${aMessage}</p>
 					</#list>
 				<#else>
-					<p class="debug">${key} = ${value}</p>
+					<p class="${cssClass}">${key} = ${value}</p>
 				</#if>
 			</#list>
 		<#elseif (message?is_sequence)>
@@ -47,16 +62,16 @@ param : message : the message to display (a String)
 			<#list message as value>
 				<#if value?is_sequence>
 					<#list value as aMessage>
-						<p class="debug"> ${aMessage}</p>
+						<p class="${cssClass}"> ${aMessage}</p>
 					</#list>
 				<#elseif (value?is_boolean)>
-					<p class="debug">${value?string('yes', 'no')}</p>
+					<p class="${cssClass}">${value?string('yes', 'no')}</p>
 				<#else>
-					<p class="debug">${value}</p>
+					<p class="${cssClass}">${value}</p>
 				</#if>
 			</#list>
 		<#else>
-			<p class="debug"> ${message}</p>
+			<p class="${cssClass}"> ${message}</p>
 		</#if>
 		</div>
 	</#if>

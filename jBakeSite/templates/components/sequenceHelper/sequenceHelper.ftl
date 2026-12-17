@@ -132,6 +132,23 @@ return : the value assoicaited with the key or the default value
 	<#return returnValue>
 </#function>
 
+
+<#macro join sequence, separator=",", after="", wrapTo="">
+	<#if logHelper??>
+		${logHelper.stackDebugMessage("sequenceHelper.join : joining a sequence of " + sequence?size + ",with separator : " + separator + ", after : " +  after + ", wraptTO : " + wrapTo)}
+	</#if>
+	<#if (sequence?size > 0)>
+		<#list sequence as anElement>
+			<@common.wrap wrapTo>
+				${anElement}
+			</@common.wrap>
+			<#sep>${separator}</#sep>
+		</#list>
+		${after}
+	</#if>
+	
+</#macro>
+
 <#function appendToListInHash hash property newVal createIfNotExist=true>
 	<#if logHelper??>
 			${logHelper.stackDebugMessage("sequenceHelper.appendToListInHash : adding an element in : " +  property + ", on hash")}

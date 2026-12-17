@@ -56,10 +56,13 @@
 	color:${webleger.site.style.primary.background.color.medium}
 }
 
-.btn-primary.dowloadLink .label {
+.btn.dowloadLink .label {
 	white-space:normal;
+}
+.btn-primary.dowloadLink .label {
 	color:${webleger.site.style.primary.color};
 }
+
 
 .metaDataListInLine {
 	display: flex;
@@ -380,7 +383,7 @@ h2 {
 .cardWithDetailsSubTemplate {
 	border-radius:24px;
 	margin:6px 0;
-	padding:12px 12px 0 12px;
+	padding:12px;
 	border:1px solid ${webleger.site.style.border.color};
 	background-color:${webleger.site.style.card.background.color};
 }
@@ -668,6 +671,7 @@ h2 {
 	display: flex;
 	flex-direction:column;
 	height:100%;
+	padding:6px;
 	border:1px solid ${webleger.site.style.border.color};
 	background-color:${webleger.site.style.card.background.color};
 }

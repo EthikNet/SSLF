@@ -1,4 +1,4 @@
-title=GAEC GUILLOU François
+title=GUILLOU François
 date=2026-10-23
 type=org_openCiLife_block
 category=acteur_economique
